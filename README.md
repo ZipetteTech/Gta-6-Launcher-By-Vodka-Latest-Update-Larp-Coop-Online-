@@ -1,4 +1,4 @@
-# VODKA LAUNCHER
+# VODKA LAUNCHER 0.9.0 Latest Version
 ### Build 0.9.0 — Advanced Compatibility Framework & Cooperative Experience
 
 **Project Overview**
