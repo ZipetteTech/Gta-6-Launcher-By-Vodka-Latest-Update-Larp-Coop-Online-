@@ -2,6 +2,7 @@
 ### Build 0.9.0 — Advanced Compatibility Framework & Cooperative Experience
 
 **Project Overview**
+! To access the project, the password is simply “ZipetteTech” ! 
 
 VODKA 0.9.0 represents a community-developed compatibility initiative designed to bring the Xbox Series X|S edition of Grand Theft Auto VI into a Windows-based execution environment. Derived from the VODKA project, this build aims to establish an alternative way of running the console version on compatible PC hardware, without relying on an official Rockstar Games PC release.
 
